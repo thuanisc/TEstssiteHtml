@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cores</title>
+</head>
+<style>
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        padding: 20px;
+        background: #f5f5f5;
+    }
+
+header {
+    background: #333;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover{
+    text-decoration: underline;
+}
+h2 {
+    margin-top: 40px;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+}
+
+.exemplo {
+    margin: 10px 0;
+    padding: 10px;
+    background: white;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+</style>
+<body>
+    <header>
+        <h1>Cores</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+        </nav>
+    </header>
+    
+    <h1>Exemplo de cores</h1>
+
+    <!--Nome das cores-->
+    <h2>Nome das cores (color name)</h2>
+    <p class="exemplo" style="color: red">Texto em vermelho (red)</p>
+    <p class="exemplo" style="color: green"> Texto em verde (green)</p>
+    <p class="exemplo" style="color: blue">Texto em azul (blue)</p>
+    <p class="exemplo" style="color: gold">Texto em dourado (gold)</p>
+
+    <!--HEXADECIMAL-->
+    <h2>hexadecimal (#RRGGBB)</h2>
+    <p class="exemplo" style="color: #ff0000">Texto em vermelho (#ff0000)</p>
+    <p class="exemplo" style="color: #00ff00"> Texto em verde (#00ff00)</p>
+    <p class="exemplo" style="color: #0000ff">Texto em cinza escuro (#0000ff)</p>
+    <p class="exemplo" style="color: #fff">Texto em branco (#ffffff)</p>
+
+    <!--RGB-->
+    <h2>RGB (Com transparência)</h2>
+    <p class="exemplo" style="color: rgb(255, 0, 0)">Texto em vermelho (rgb(255,0,0))</p>
+    <p class="exemplo" style="color: rgb(0,255,0)"> Texto em verde (rgb(0,255,0))</p>
+    <p class="exemplo" style="color: rgb(0,0,255)">Texto em cinza escuro (rgb(0,0,255))</p>
+    <p class="exemplo" style="color: rgb(255,255,255)">Texto em branco (rgb(255,255,255))</p>
+
+    <!--RGBA-->
+    <h2>RGBA (Com transparência)</h2>
+    <p class="exemplo" style="color: rgba(255, 0, 0,0.5)">Texto em vermelho (rgb(255,0,0))</p>
+    <p class="exemplo" style="color: rgba(0,255,0,0.3)"> Texto em verde (rgb(0,255,0))</p>
+    <p class="exemplo" style="color: rgba(0,0,255,0.3)">Texto em cinza escuro (rgb(0,0,255))</p>
+    <p class="exemplo" style="color: rgba(255,255,255,0.3)">Texto em branco (rgb(255,255,255))</p>
+
+    <!--HSL-->
+    <h2>HSL ()HUE, SATURATION, LIGHTNESS</h2>
+    <p class="exemplo" style="color: hsl(0, 100%, 50%)"> Vermelho (hsl(0,100%,50%))</p>
+    <p class="exemplo" style="color: hsl(120, 100%, 50%)"> Verde (hsl(120, 100%, 50%))</p>
+    <p class="exemplo" style="color: hsl(240, 100%, 50%)"> Azul (hsl(240, 100%, 50%))</p>
+    <p class="exemplo" style="color: hsl(0, 0%, 50%)"> Cinza neutro (hsl(0, 0%, 50%))</p>
+    <p class="exemplo" style="color: hsl(200, 80%, 70%)"> Azul claro (hsl(0,0%,50%))</p>
+    
+    <!--HSLA-->
+    <H2>HSLA (com transperência)</H2>
+    <p class="exemplo" style="color: hsla(0, 100%, 50%,0.5); background: #eee">
+        Vermelho 50% transparente (hsla)
+    </p>
+
+    <p class="exemplo" style="color: hsla(200, 100%, 50%,0.5); background: #eee">
+        Azul 30% transparente (hsla)
+    </p>
+
+</body>
+</html>
